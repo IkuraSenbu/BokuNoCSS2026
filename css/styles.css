@@ -1,0 +1,26 @@
+.bacon {
+    background-color: green;
+}
+.broccoli {
+    background-color: red;
+}
+.circular {
+    border-radius: 100%;
+}
+h1 {
+    color: red;
+    font-size: 200px;
+}
+#heading {
+    color: blue;
+}
+img {
+    background-color: black;
+    transform: rotate(67deg);
+}
+img:hover {
+background-color:gold;
+}
+.moodeng {
+    background-color: pink;
+}
